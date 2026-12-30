@@ -13,11 +13,35 @@ colina, kit de construção modular estilo Lego e mago jogável.
 
 ## Baixar e jogar (Windows)
 
-Baixe o **Projeto-Warlords-v0.0.2-Windows.zip** na página de
+Baixe o **Projeto-Warlords-v0.0.3-Windows.zip** na página de
 [Releases](../../releases), descompacte e abra `Projeto Warlords.exe`.
 Não precisa instalar nada. Como o executável não tem assinatura digital,
 o Windows SmartScreen pode avisar na primeira abertura: clique em
 "Mais informações" e depois em "Executar assim mesmo".
+
+## Novidades da 0.0.3
+
+- **Boss da Primeira Noite: Wyzel, o Arqueiro Monobola.** Goblin alto,
+  magro e careca, de olho único enorme, arco grande e barra de vida de
+  boss. Ele mantém distância, mira com aviso antes de atirar, manda
+  rajada de flechas, joga a granada gritando "olha a monbola", provoca
+  com "ha! gastou 500 reais pra isso ?" e, ao cair, se despede com
+  "Já volto minha mulher tá me chamando".
+- **Ataque de gelo do mago** (Q ou botão do meio): lança de gelo com
+  rastro de neve que congela inimigos comuns e deixa o Wyzel lento.
+- **Floresta viva**: árvores cada uma diferente, cores de outono, luz
+  filtrada pelas copas, folhas caídas, musgo e samambaias, caminho de
+  pedra antiga rachada, chuva com sol e poças, raios de sol entre as
+  copas, pássaros, borboletas e um coelho que foge do jogador.
+- **Otimização**: colisão contínua dos projéteis, limite de vozes de
+  som, shaders pré-compilados atrás da tela de apresentação, pooling,
+  LOD, grade espacial, culling e animação distante simplificada.
+
+![Wyzel, o Arqueiro Monobola](docs/projeto-warlords-wyzel.png)
+
+![Floresta viva](docs/projeto-warlords-floresta.png)
+
+![Ataque de gelo](docs/projeto-warlords-gelo.png)
 
 ## Novidades da 0.0.2
 
@@ -65,6 +89,7 @@ o Windows SmartScreen pode avisar na primeira abertura: clique em
 | V | Primeira / terceira pessoa |
 | Clique esquerdo | Coletar ou atacar |
 | Botão direito | Ataque do cajado |
+| Q / botão do meio | Ataque de gelo |
 | B | Modo construção |
 | Q/E, R, T/G | Trocar, girar e ajustar a peça |
 | F | Porta, fruta ou assar carne |
@@ -77,7 +102,7 @@ o Windows SmartScreen pode avisar na primeira abertura: clique em
 
 ## Código-fonte
 
-O projeto Godot completo vai no arquivo **projeto-warlords-v0.0.2.zip**
+O projeto Godot completo vai no arquivo **projeto-warlords-v0.0.3.zip**
 da release. Para abrir: instale o Godot 4.8, importe a pasta do
 projeto (a que contém `project.godot`) e aperte play.
 
