@@ -6,8 +6,8 @@ Windows**, projeto leve e jogável, evoluindo na linha de versões
 cadenciado estilo New World: Aeternum e foco medieval total, está em
 desenvolvimento como projeto à parte.
 
-Assets modelados no **Blender**: terreno com rio e floresta, castelo na
-colina, kit de construção modular estilo Lego e mago jogável.
+Assets modelados no **Blender**: terreno com rio e floresta, cidade medieval,
+kit de construção modular estilo Lego e personagens jogáveis.
 
 ![Personagens do Projeto Warlords](docs/projeto-warlords-personagens.png)
 
@@ -21,11 +21,33 @@ baixa cerca de 64 MB.
 
 ## Baixar e jogar (Windows)
 
-Baixe o **Projeto-Warlords-v0.0.4.1-Windows.zip** na página de
+Baixe o **Projeto-Warlords-v0.0.5-Windows.zip** na página de
 [Releases](../../releases), descompacte e abra `Projeto Warlords.exe`.
 Não precisa instalar nada. Como o executável não tem assinatura digital,
 o Windows SmartScreen pode avisar na primeira abertura: clique em
 "Mais informações" e depois em "Executar assim mesmo".
+
+## Novidades da 0.0.5
+
+- **Três classes e dois gêneros**: mago, guerreiro e arqueiro, com
+  escolha no novo jogo e troca no pause.
+- **Menu inicial e pause de verdade**: Continuar ou Novo Jogo, atributos,
+  inventário, tutorial organizado e remapeamento de controles.
+- **Cidade Pedra Alta** jogável, com moradores, mercado e ferreiro.
+- **Casa da Gih cheia de gatos**: quest repetível a cada 30 minutos para
+  caçar o Wyzel e cobrar o dinheiro que ele deve a ela, mesmo de dia.
+- **Mapa dobrado, sem castelo**: 480x480 m, com a Colina das Ruínas onde
+  ficava o castelo e um anel de terras selvagens ao redor.
+- Construção com 39 peças, loja de moedas, NPCs melhores, terror dos
+  lobos à noite, VFX de outono próprios e floresta sem árvores cópia.
+
+![Menu inicial](docs/projeto-warlords-menu-inicial-0.0.5.png)
+
+![Cidade Pedra Alta](docs/projeto-warlords-cidade-0.0.5.png)
+
+![Casa da Gih e dos gatos](docs/projeto-warlords-casa-gih-gatos-0.0.5.png)
+
+![Classes e gêneros](docs/projeto-warlords-classes-0.0.5.png)
 
 ## Novidades da 0.0.4.1
 
