@@ -13,11 +13,16 @@ colina, kit de construção modular estilo Lego e mago jogável.
 
 ## Baixar e jogar (Windows)
 
-Baixe o **Projeto-Warlords-v0.0.3-Windows.zip** na página de
+Baixe o **Projeto-Warlords-v0.0.3.1-Windows.zip** na página de
 [Releases](../../releases), descompacte e abra `Projeto Warlords.exe`.
 Não precisa instalar nada. Como o executável não tem assinatura digital,
 o Windows SmartScreen pode avisar na primeira abertura: clique em
 "Mais informações" e depois em "Executar assim mesmo".
+
+## Novidades da 0.0.3.1
+
+- **Intro musical**: a tela do O Covil Games Studio agora tem música
+  em loop enquanto espera você apertar uma tecla ou clicar para entrar.
 
 ## Novidades da 0.0.3
 
@@ -102,7 +107,7 @@ o Windows SmartScreen pode avisar na primeira abertura: clique em
 
 ## Código-fonte
 
-O projeto Godot completo vai no arquivo **projeto-warlords-v0.0.3.zip**
+O projeto Godot completo vai no arquivo **projeto-warlords-v0.0.3.1.zip**
 da release. Para abrir: instale o Godot 4.8, importe a pasta do
 projeto (a que contém `project.godot`) e aperte play.
 
