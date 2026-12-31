@@ -11,6 +11,14 @@ colina, kit de construção modular estilo Lego e mago jogável.
 
 ![Personagens do Projeto Warlords](docs/projeto-warlords-personagens.png)
 
+## Jogar no navegador
+
+Sem baixar nada:
+[renanmatheuslabrantes.github.io/Projeto-Warlords](https://renanmatheuslabrantes.github.io/Projeto-Warlords/)
+
+Recomendado no PC, com mouse e teclado. O primeiro carregamento
+baixa cerca de 64 MB.
+
 ## Baixar e jogar (Windows)
 
 Baixe o **Projeto-Warlords-v0.0.3.1-Windows.zip** na página de
