@@ -21,11 +21,33 @@ baixa cerca de 64 MB.
 
 ## Baixar e jogar (Windows)
 
-Baixe o **Projeto-Warlords-v0.0.3.1-Windows.zip** na página de
+Baixe o **Projeto-Warlords-v0.0.4-Windows.zip** na página de
 [Releases](../../releases), descompacte e abra `Projeto Warlords.exe`.
 Não precisa instalar nada. Como o executável não tem assinatura digital,
 o Windows SmartScreen pode avisar na primeira abertura: clique em
 "Mais informações" e depois em "Executar assim mesmo".
+
+## Novidades da 0.0.4
+
+Atualização só do **Kamos**:
+
+- **NPC de dia**: Kamos, o Cavalheiro das Mil Conquistas, espera perto
+  da base com diálogo e a missão **A lembrança desaparecida**.
+  Devolver a carta rende o **Anel das Mil Conquistas**, com mais mana
+  e regeneração.
+- **Boss da Terceira Noite**: Kamos, o Desejo Proibido, Rei dos
+  Corações Partidos. Duelo mágico cadenciado com feitiços anunciados:
+  **Rosa de Sangue**, **Olhar Hipnótico**, **Coração Partido** com
+  espectros e **Charme Irresistível**. Abaixo de 40% de vida, a
+  **Última Conquista** transforma a arena em salão encantado.
+- **Escudo mágico do jogador**: segurar **E** fora do modo construção
+  bloqueia os feitiços e devolve a Rosa de Sangue.
+- Recompensas: título **Aquele que Sobreviveu ao Charme** e visual do
+  Rei dos Corações Partidos para o mago, alternável com **L**.
+
+![Kamos, o Desejo Proibido](docs/projeto-warlords-kamos.png)
+
+![Kamos NPC de dia](docs/projeto-warlords-kamos-npc.png)
 
 ## Novidades da 0.0.3.1
 
@@ -103,6 +125,8 @@ o Windows SmartScreen pode avisar na primeira abertura: clique em
 | Clique esquerdo | Coletar ou atacar |
 | Botão direito | Ataque do cajado |
 | Q / botão do meio | Ataque de gelo |
+| E (segurar) | Escudo mágico |
+| L | Visual do Rei dos Corações Partidos |
 | B | Modo construção |
 | Q/E, R, T/G | Trocar, girar e ajustar a peça |
 | F | Porta, fruta ou assar carne |
@@ -115,7 +139,7 @@ o Windows SmartScreen pode avisar na primeira abertura: clique em
 
 ## Código-fonte
 
-O projeto Godot completo vai no arquivo **projeto-warlords-v0.0.3.1.zip**
+O projeto Godot completo vai no arquivo **projeto-warlords-v0.0.4.zip**
 da release. Para abrir: instale o Godot 4.8, importe a pasta do
 projeto (a que contém `project.godot`) e aperte play.
 
