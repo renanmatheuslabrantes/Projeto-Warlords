@@ -21,11 +21,31 @@ baixa cerca de 64 MB.
 
 ## Baixar e jogar (Windows)
 
-Baixe o **Projeto-Warlords-v0.0.5-Windows.zip** na página de
+Baixe o **Projeto-Warlords-v0.0.5.1-Windows.zip** na página de
 [Releases](../../releases), descompacte e abra `Projeto Warlords.exe`.
 Não precisa instalar nada. Como o executável não tem assinatura digital,
 o Windows SmartScreen pode avisar na primeira abertura: clique em
 "Mais informações" e depois em "Executar assim mesmo".
+
+## Novidades da 0.0.5.1
+
+- **Landscape refeito**: pedras achatadas com base enterrada e musgo,
+  anel selvagem com cor por inclinação e afloramento de pedra, árvores
+  assentadas e ruínas no chão local.
+- **Casas interativas e entrávies**: as 8 casas de Pedra Alta, a casa
+  da Gih e a casa da base com porta que abre no F, interior mobiliado,
+  lareira acesa e lacunas preenchidas, forro, empenas, beirais e
+  janelas com vidro.
+- **Caminhada em 6 passos**: movimento suave, pegadas que somem, som
+  de passos com variação de tom e foot IK acompanhando o terreno.
+
+![Cidade Pedra Alta](docs/projeto-warlords-lacunas-depois-cidade-fora.png)
+
+![Interior de casa](docs/projeto-warlords-lacunas-depois-cidade-dentro.png)
+
+![Casa da Gih por dentro](docs/projeto-warlords-lacunas-depois-gih-dentro.png)
+
+![Anel selvagem](docs/projeto-warlords-landscape-depois-anel.png)
 
 ## Novidades da 0.0.5
 
@@ -169,7 +189,7 @@ Atualização só do **Kamos**:
 
 ## Código-fonte
 
-O projeto Godot completo vai no arquivo **projeto-warlords-v0.0.4.1.zip**
+O projeto Godot completo vai no arquivo **projeto-warlords-v0.0.5.1.zip**
 da release. Para abrir: instale o Godot 4.8, importe a pasta do
 projeto (a que contém `project.godot`) e aperte play.
 
