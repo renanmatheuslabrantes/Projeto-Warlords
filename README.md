@@ -21,11 +21,31 @@ baixa cerca de 64 MB.
 
 ## Baixar e jogar (Windows)
 
-Baixe o **Projeto-Warlords-v0.0.5.1-Windows.zip** na página de
+Baixe o **Projeto-Warlords-v0.0.5.2-Windows.zip** na página de
 [Releases](../../releases), descompacte e abra `Projeto Warlords.exe`.
 Não precisa instalar nada. Como o executável não tem assinatura digital,
 o Windows SmartScreen pode avisar na primeira abertura: clique em
 "Mais informações" e depois em "Executar assim mesmo".
+
+## Novidades da 0.0.5.2
+
+- **Cidade Pedra Alta refeita**, inspirada em Lumbridge: praça com
+  fonte, torre senhorial, capela, mercado, forja, banco, taverna,
+  moinho, rio com ponte de pedra e caminhos ligando tudo.
+- **18 NPCs alocados** com nome, função, fala e rotina pela cidade.
+- **Personagens mais humanos**: proporções de adulto, rosto, pescoço,
+  cotovelo, mãos, joelho e pés, roupa por classe e gênero.
+- **14 gatos visíveis** na casa da Gih, dentro e no quintal.
+- Pernas corrigidas sem giro acumulado e som refeito em 16 bits,
+  com volume geral ajustável no pause.
+
+![Cidade nova](docs/projeto-warlords-cidade-nova-geral-0.0.5.2.png)
+
+![Praça e fonte](docs/projeto-warlords-cidade-nova-praca-fonte-0.0.5.2.png)
+
+![Personagens](docs/personagens-frente.png)
+
+![Gatos da Gih](docs/projeto-warlords-gatos-dentro-0.0.5.2.png)
 
 ## Novidades da 0.0.5.1
 
@@ -189,7 +209,7 @@ Atualização só do **Kamos**:
 
 ## Código-fonte
 
-O projeto Godot completo vai no arquivo **projeto-warlords-v0.0.5.1.zip**
+O projeto Godot completo vai no arquivo **projeto-warlords-v0.0.5.2.zip**
 da release. Para abrir: instale o Godot 4.8, importe a pasta do
 projeto (a que contém `project.godot`) e aperte play.
 
