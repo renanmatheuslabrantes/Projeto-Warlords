@@ -21,11 +21,18 @@ baixa cerca de 64 MB.
 
 ## Baixar e jogar (Windows)
 
-Baixe o **Projeto-Warlords-v0.0.4-Windows.zip** na página de
+Baixe o **Projeto-Warlords-v0.0.4.1-Windows.zip** na página de
 [Releases](../../releases), descompacte e abra `Projeto Warlords.exe`.
 Não precisa instalar nada. Como o executável não tem assinatura digital,
 o Windows SmartScreen pode avisar na primeira abertura: clique em
 "Mais informações" e depois em "Executar assim mesmo".
+
+## Novidades da 0.0.4.1
+
+- **Navegador otimizado**: perfil leve automático na versão web, com
+  resolução 3D dinâmica, sombras e partículas mais leves e distâncias
+  de detalhe menores. Tecla **O** alterna qualidade
+  Automático/Alto/Leve em qualquer plataforma.
 
 ## Novidades da 0.0.4
 
@@ -127,6 +134,7 @@ Atualização só do **Kamos**:
 | Q / botão do meio | Ataque de gelo |
 | E (segurar) | Escudo mágico |
 | L | Visual do Rei dos Corações Partidos |
+| O | Qualidade Automático/Alto/Leve |
 | B | Modo construção |
 | Q/E, R, T/G | Trocar, girar e ajustar a peça |
 | F | Porta, fruta ou assar carne |
@@ -139,7 +147,7 @@ Atualização só do **Kamos**:
 
 ## Código-fonte
 
-O projeto Godot completo vai no arquivo **projeto-warlords-v0.0.4.zip**
+O projeto Godot completo vai no arquivo **projeto-warlords-v0.0.4.1.zip**
 da release. Para abrir: instale o Godot 4.8, importe a pasta do
 projeto (a que contém `project.godot`) e aperte play.
 
